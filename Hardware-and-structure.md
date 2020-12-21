@@ -11,7 +11,7 @@ In our case we integrated the controller's API with the camera's API to automate
 #### The camera
 For the purpose of this research we used the Intel RealSense D435i (la nuestra es la i,  no?) camera (tech specs datasheet: https://www.intelrealsense.com/wp-content/uploads/2020/06/Intel-RealSense-D400-Series-Datasheet-June-2020.pdf). This camera is equipped with an rgb sensor, and infrared projector, left and right imagers and a vision processor board (Figure 3). 
 
-![](https://photos.app.goo.gl/X7HucjQx9Q1nA2RR6)
+![Figure 3. Intel RealSense D435i schematic.](https://photos.app.goo.gl/X7HucjQx9Q1nA2RR6)
 
 The Intel RealSense vision processor D4 uses the left and right imagers and IR sensor data to calculate the depth value for each pixel and generate a depth frame. 
 The camera can be controlled from the Intel RealSense Viewer which comes with several tools and allows the user to visualize the camera output in real time, record rgb and depth videos, turn on and off any of the sensors, change resolutions, etc. 
