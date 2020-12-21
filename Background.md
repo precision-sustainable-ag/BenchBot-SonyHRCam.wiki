@@ -1,17 +1,8 @@
-### Design description
+### The beginning: discomfort can be a great thing
+We want to tell you a little bit about how this project started. As plenty of the technology being currently used by modern society this project started because some people were **uncomfortable**. In the year 2019 a breeding experiment to develop  a crimson clover (*Trifolium incarnatum* L.) shade tolerant population for inter-seeding was launched in one of the greenhouses at the BARC - USDA research center in Maryland. We had 73 genotypes, 3 treatments and 4 reps (= 876 plants!!!). 
+In order to evaluate the performance of the genotypes under different shade conditions we used classic phenotyping techniques such as measuring the width and height of each plant. We also took pictures of the plants using a pvc frame and a cannon xxx camera (Figure1) with the intent of using those to evaluate the performance of the plants as well. This process was repeated every week for 10 weeks. Measuring and taking pictures of 876 plants required two people for 4 and 8 hours respectively. Furthermore, the quality of the images that we acquire wasn't great and required a lot of post processing to get any information (Image 2).
+At the end of the experiment, all the plants that survived the 70% treatment were kept for seed production to start the plants for the second year of breeding. While the plants were growing and producing seeds in the greenhouse we started thinking that there had to be a better way. An alternative to spending 24 hours in a greenhouse in summer with a 37 to 40 ^o^C temperature, an alternative to the not ideal pictures we were acquiring. And that's how the idea was born 'let's build a structure that can move on it's own to which we will mount a camera that can take rgb and depth images so we can be in the office doing other things on an air conditioned environment while the structure does all the work for us'. An idea was born, if you want to know how we are making it happen keep reading...
 
-The prototype consists of four main components, the structure per se, a laptop, a camera and a telescopic attachment that we use to mount the camera.
+### The in-between: on the name of comfort 
 
-#### The structure
-The main structure (Figure 1) was acquired from Vention (https://vention.io/), a Canadian company which offers low cost and high quality components to develop customable automated equipment. 
-The structure consists manly of an aluminum frame, a ball screw actuator, a stepper motor, a controller, proximity sensors and a rotary encoder. All the fasteners and bolts needed for the assembly are provided by the company as well.
-The controller (Figure 2) has an integrated Linux single-board computer and IP connectivity and can be managed through an easy to use user interface or through the open source SDK (Would you say API, library, SDK?) which allows the user to customize the automation and integrate it with other APIs if needed.
-In our case we integrated the controller's API with the camera's API to automate the image acquisition process (the script can be found in this repository in the **software** folder as *running_code.py*).
-
-#### The camera
-For the purpose of this research we used the Intel RealSense D435i (la nuestra es la i,  no?) camera (tech specs datasheet: https://www.intelrealsense.com/wp-content/uploads/2020/06/Intel-RealSense-D400-Series-Datasheet-June-2020.pdf). This camera is equipped with an rgb sensor, and infrared projector, left and right imagers and a vision processor board (Figure 3). 
-The Intel RealSense vision processor D4 uses the left and right imagers and IR sensor data to calculate the depth value for each pixel and generate a depth frame. 
-The camera can be controlled from the Intel RealSense Viewer which comes with several tools and allows the user to visualize the camera output in real time, record rgb and depth videos, turn on and off any of the sensors, change resolutions, etc. 
-The other option is to use the Intel RealSense SDK 2.0. This open source library gives the user more control over the camera functionalities and allows the integration with other APIs. 
-
-#### The telescopic attachment
+### Where are we going?
