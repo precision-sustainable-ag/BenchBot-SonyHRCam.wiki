@@ -1,4 +1,5 @@
 Take a look of our GitHub repository: https://github.com/precision-sustainable-ag/OpenCV_Competition2021/
+Our wiki! https://github.com/precision-sustainable-ag/OpenCV_Competition2021/wiki
 
 Here our proposal.
 
